@@ -9,7 +9,7 @@ save_dir = f"dataset/{name}"
 os.makedirs(save_dir, exist_ok=True)
 
 # Maximum number of photos to capture
-MAX_PHOTOS = 500
+MAX_PHOTOS = 100
 
 mp_face = mp.solutions.face_mesh
 
