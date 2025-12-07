@@ -1,2 +1,5 @@
 .venv
-dataset
+dataset/
+models/
+*.xml
+*.json
